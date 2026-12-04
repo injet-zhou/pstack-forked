@@ -25,9 +25,9 @@ Skills CLI 要求 Node.js 22.20 或更新版本。可以先在本地查看已导
 npx skills add . --list
 ```
 
-将导入的目录提交并推送到 GitHub 后，把下面的 `OWNER` 替换成仓库所有者。从要使用 Skill 的项目目录运行。
+从要使用 Skill 的项目目录运行:
 
 ```bash
-npx skills add OWNER/pstack-forked --list
-npx skills add OWNER/pstack-forked --skill reframe
+npx skills add injet-zhou/pstack-forked --list
+npx skills add injet-zhou/pstack-forked --skill reframe
 ```
